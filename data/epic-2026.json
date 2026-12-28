@@ -1,0 +1,132 @@
+[
+  {
+    "title": "Skull and Bones Deluxe Edition",
+    "windowStartUtc": "2026-12-10T16:00:00Z",
+    "windowEndUtc": "2026-12-17T16:00:00Z",
+    "format": "7-Day Kickoff",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/free-games",
+    "originalPriceUsd": 79.99
+  },
+  {
+    "title": "My Time at Sandrock",
+    "windowStartUtc": "2026-12-17T16:00:00Z",
+    "windowEndUtc": "2026-12-18T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/free-games",
+    "originalPriceUsd": 39.99
+  },
+  {
+    "title": "PlateUp!",
+    "windowStartUtc": "2026-12-18T16:00:00Z",
+    "windowEndUtc": "2026-12-19T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/plateup",
+    "originalPriceUsd": 19.99
+  },
+  {
+    "title": "1000xRESIST",
+    "windowStartUtc": "2026-12-19T16:00:00Z",
+    "windowEndUtc": "2026-12-20T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/1000xresist",
+    "originalPriceUsd": 19.99
+  },
+  {
+    "title": "Graveyard Keeper",
+    "windowStartUtc": "2026-12-20T16:00:00Z",
+    "windowEndUtc": "2026-12-21T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
+    "originalPriceUsd": null
+  },
+  {
+    "title": "Demonic Mahjong",
+    "windowStartUtc": "2026-12-21T16:00:00Z",
+    "windowEndUtc": "2026-12-22T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
+    "originalPriceUsd": null
+  },
+  {
+    "title": "Dungeon Clawler",
+    "windowStartUtc": "2026-12-22T16:00:00Z",
+    "windowEndUtc": "2026-12-23T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
+    "originalPriceUsd": null
+  },
+  {
+    "title": "Fortune Seller",
+    "windowStartUtc": "2026-12-23T16:00:00Z",
+    "windowEndUtc": "2026-12-24T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
+    "originalPriceUsd": null
+  },
+  {
+    "title": "Sea of Stars: Sunset Edition",
+    "windowStartUtc": "2026-12-24T16:00:00Z",
+    "windowEndUtc": "2026-12-25T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97",
+    "originalPriceUsd": null
+  },
+  {
+    "title": "DEATHLOOP",
+    "windowStartUtc": "2026-12-25T16:00:00Z",
+    "windowEndUtc": "2026-12-26T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/deathloop",
+    "originalPriceUsd": null
+  },
+  {
+    "title": "UNBEATABLE",
+    "windowStartUtc": "2026-12-26T16:00:00Z",
+    "windowEndUtc": "2026-12-27T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "expired",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49",
+    "originalPriceUsd": null
+  },
+  {
+    "title": "Monument Valley 3",
+    "windowStartUtc": "2026-12-27T16:00:00Z",
+    "windowEndUtc": "2026-12-28T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "active",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/monument-valley-3-e8f642",
+    "originalPriceUsd": null
+  },
+  {
+    "title": "Mystery Game #13 — Holiday Sale 2026",
+    "windowStartUtc": "2026-12-28T16:00:00Z",
+    "windowEndUtc": "2026-12-29T16:00:00Z",
+    "format": "24h Mystery",
+    "status": "upcoming",
+    "isMystery": true,
+    "storeUrl": "https://store.epicgames.com/en-US/free-games",
+    "originalPriceUsd": null
+  }
+]

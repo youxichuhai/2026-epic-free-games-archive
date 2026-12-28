@@ -1,0 +1,37 @@
+name: Update 2026 Epic Free Games Archive
+
+on:
+  schedule:
+    # Runs daily at 16:15 UTC (15 minutes after Epic's 16:00 UTC free-game rotation)
+    - cron: '15 16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout archive repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync Epic Games Store free promotions
+        run: node scripts/update-archive.mjs
+
+      - name: Commit and push updates if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md data/epic-2026.json
+            git commit -m "chore(archive): sync Epic Games freebie rotation ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No changes to commit."
+          fi
