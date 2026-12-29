@@ -28,12 +28,13 @@ Epic Games kicked off the 2026 Holiday Sale with a 7-day mystery giveaway on **D
 | 9 | Dec 24 – Dec 25, 2026 | **Sea of Stars: Sunset Edition** | 24h Mystery | Expired | [Epic Store](https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97) |
 | 10 | Dec 25 – Dec 26, 2026 | **DEATHLOOP** | 24h Mystery | Expired | [Epic Store](https://store.epicgames.com/en-US/p/deathloop) |
 | 11 | Dec 26 – Dec 27, 2026 | **UNBEATABLE** | 24h Mystery | Expired | [Epic Store](https://store.epicgames.com/en-US/p/unbeatable-e0ea49) |
-| 12 | Dec 27 – Dec 28, 2026 | **Monument Valley 3** | 24h Mystery | **Live Now** | [Claim on Epic](https://store.epicgames.com/en-US/p/monument-valley-3-e8f642) |
-| 13 | Dec 28 – Dec 29, 2026 | *Mystery Game #13 — Holiday Sale 2026 (Unlocks 16:00 UTC)* | 24h Mystery | Upcoming | [Epic Free Games Vault](https://store.epicgames.com/en-US/free-games) |
+| 12 | Dec 27 – Dec 28, 2026 | **Monument Valley 3** | 24h Mystery | Expired | [Epic Store](https://store.epicgames.com/en-US/p/monument-valley-3-e8f642) |
+| 13 | Dec 28 – Dec 29, 2026 | **Alien: Isolation** | 24h Mystery | **Live Now** | [Claim on Epic](https://store.epicgames.com/en-US/p/alien-isolation) |
+| 14 | Dec 29 – Dec 30, 2026 | *Mystery Game #14 — Holiday Sale 2026 (Unlocks 16:00 UTC)* | 24h Mystery | Upcoming | [Epic Free Games Vault](https://store.epicgames.com/en-US/free-games) |
 <!-- EPIC_TABLE_END -->
 
 <!-- EPIC_LAST_VERIFIED_START -->
-*Last verified: Dec 28, 2026 · 03:35 UTC*
+*Last verified: Dec 29, 2026 · 00:37 UTC*
 <!-- EPIC_LAST_VERIFIED_END -->
 
 ---
