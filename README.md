@@ -31,12 +31,12 @@ Epic Games kicked off the 2026 Holiday Sale with a 7-day mystery giveaway on **D
 | 12 | Dec 27 – Dec 28, 2026 | **Monument Valley 3** | 24h Mystery | Expired | [Epic Store](https://store.epicgames.com/en-US/p/monument-valley-3-e8f642) |
 | 13 | Dec 28 – Dec 29, 2026 | **Alien: Isolation** | 24h Mystery | Expired | [Epic Store](https://store.epicgames.com/en-US/p/alien-isolation) |
 | 14 | Dec 29 – Dec 30, 2026 | **The Survivalists** | 24h Mystery | Expired | [Epic Store](https://store.epicgames.com/en-US/p/the-survivalists-a43bfc) |
-| 15 | Dec 30 – Dec 31, 2026 | **Another Crab's Treasure** | 24h Mystery | **Live Now** | [Claim on Epic](https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46) |
-| 16 | Dec 31 – Jan 7, 2027 | *Mystery Game #16 — Holiday Sale 2026 (Unlocks 16:00 UTC)* | Weekly | Upcoming | [Epic Free Games Vault](https://store.epicgames.com/en-US/free-games) |
+| 15 | Dec 30 – Dec 31, 2026 | **Another Crab's Treasure** | 24h Mystery | Expired | [Epic Store](https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46) |
+| 16 | Dec 31 – Jan 7, 2027 | **PAYDAY 3** | Weekly | **Live Now** | [Claim on Epic](https://store.epicgames.com/en-US/p/payday-3) |
 <!-- EPIC_TABLE_END -->
 
 <!-- EPIC_LAST_VERIFIED_START -->
-*Last verified: Dec 30, 2026 · 23:37 UTC*
+*Last verified: Dec 31, 2026 · 21:51 UTC*
 <!-- EPIC_LAST_VERIFIED_END -->
 
 ---

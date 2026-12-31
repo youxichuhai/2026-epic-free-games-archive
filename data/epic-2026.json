@@ -144,19 +144,19 @@
     "windowStartUtc": "2026-12-30T16:00:00Z",
     "windowEndUtc": "2026-12-31T16:00:00Z",
     "format": "24h Mystery",
-    "status": "active",
+    "status": "expired",
     "isMystery": false,
     "storeUrl": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46",
     "originalPriceUsd": null
   },
   {
-    "title": "Mystery Game #16 — Holiday Sale 2026",
+    "title": "PAYDAY 3",
     "windowStartUtc": "2026-12-31T16:00:00Z",
     "windowEndUtc": "2027-01-07T16:00:00Z",
     "format": "Weekly",
-    "status": "upcoming",
-    "isMystery": true,
-    "storeUrl": "https://store.epicgames.com/en-US/free-games",
+    "status": "active",
+    "isMystery": false,
+    "storeUrl": "https://store.epicgames.com/en-US/p/payday-3",
     "originalPriceUsd": null
   }
 ]
